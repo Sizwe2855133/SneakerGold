@@ -50,7 +50,7 @@ export function ImageCarousel({ images, alt, imgClassName, fallback }) {
           <div className="car-slide" key={`${src}-${i}`}>
             <img
               className={imgClassName}
-              src={`./src/assets/${src.file}`}
+              src={`${src.file}`}
               alt={count > 1 ? `${alt} (${i + 1} of ${count})` : alt}
               loading="lazy"
               onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = fallback; }}

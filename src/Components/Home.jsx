@@ -12,7 +12,7 @@ const FONTS = [
 ];
 
 const money = (n) => `R${Number(n || 0).toFixed(2)}`;
-const asset = (path) => !path ? HERO_IMG : /^(https?:)?\/\//.test(path) ? path : `./src/assets/${path}`;
+const asset = (path) => !path ? HERO_IMG : /^(https?:)?\/\//.test(path) ? path : `${path}`;
 const listOf = (value) => {
   let v = value;
   if (typeof v === "string") { try { v = JSON.parse(v); } catch { v = v.split(","); } }

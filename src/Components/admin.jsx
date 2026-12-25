@@ -159,7 +159,7 @@ export const Admin = () => {
                   <tbody>
                     {shownProducts.map((p) => (
                       <tr key={p.id}>
-                        <td><img className="adm-thumb" src={`./src/assets/${p.images[0]}`} alt="" loading="lazy" onError={onImgError} /></td>
+                        <td><img className="adm-thumb" src={`${p.images[0]}`} alt="" loading="lazy" onError={onImgError} /></td>
                         <td>{p.name}</td>
                         <td>{brandName(p.brand)}</td>
                         <td className="mono" style={{ fontSize: 12 }}>{p.sub}</td>
@@ -194,7 +194,7 @@ export const Admin = () => {
                         <p>{asset(b.logo)}</p>
                         <img className="adm-thumb logo" src={asset(b.logo)} alt="" loading="lazy" onError={onImgError} /></td> */}
                         
-                        <td><img className="adm-thumb logo" src={`./src/assets/${b.logo}`} alt="" loading="lazy" onError={onImgError} /></td>
+                        <td><img className="adm-thumb logo" src={`${b.logo}`} alt="" loading="lazy" onError={onImgError} /></td>
                         <td>{b.name}</td>
                         <td className="mono" style={{ fontSize: 12 }}>{b.sub}</td>
                         <td>{actions("brands", b, openBrandForm, setBrands)}</td>
